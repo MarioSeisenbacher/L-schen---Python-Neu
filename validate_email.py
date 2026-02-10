@@ -2,6 +2,8 @@
 Docstring for validate_email
 
 Ich Jakob Lonauer bin der Author dieses Files.
+
+I am extending the docstring
 """
 
 import re
