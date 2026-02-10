@@ -1,3 +1,9 @@
+"""
+Docstring for validate_email
+
+Ich Jakob Lonauer bin der Author dieses Files.
+"""
+
 import re
 
 def validate_email(email):
